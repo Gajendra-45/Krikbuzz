@@ -12,6 +12,7 @@
     "db:seed": "npm --prefix backend run seed",
     "test:backend": "npm --prefix backend test",
     "test:frontend": "npm --prefix frontend test",
+    "smoke": "node backend/scripts/smokeTest.js",
     "test": "npm --prefix backend test"
   },
   "engines": {

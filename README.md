@@ -151,7 +151,17 @@ npm run test:frontend
 
 # Frontend production build check
 npm run build:frontend
+
+# End-to-end smoke test against a running local or deployed backend URL
+npm run smoke -- http://localhost:5000
 ```
+
+## Live Deployment Links
+
+- **Frontend (Vercel)**: `<add your Vercel URL after deploying>`
+- **Backend (Render/Railway)**: `<add your Render URL after deploying>`
+- **Health Check**: `<backend-url>/api/health`
+- **WebSocket**: `wss://<backend-host>/ws?matchId=demo&since=0`
 
 ## Demo Credentials (Development Seed)
 
