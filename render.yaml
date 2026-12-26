@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: krikbuzz-live-backend
+    runtime: node
+    rootDir: backend
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm run migrate && npm run seed && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: DATABASE_URL
+        sync: false
+      - key: DB_SSL
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash-lite
+      - key: CRICKET_API_KEY
+        sync: false
+      - key: CRICKET_CACHE_TTL_MS
+        value: "60000"
+      - key: CRICKET_SYNC_INTERVAL_MS
+        value: "60000"
+      - key: REDIS_URL
+        sync: false
+      - key: SIMULATOR_AUTO_START
+        value: "true"
+      - key: SIMULATOR_INTERVAL_MS
+        value: "2500"
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
