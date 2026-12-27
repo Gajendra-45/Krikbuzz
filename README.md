@@ -158,10 +158,10 @@ npm run smoke -- http://localhost:5000
 
 ## Live Deployment Links
 
-- **Frontend (Vercel)**: `<add your Vercel URL after deploying>`
-- **Backend (Render/Railway)**: `<add your Render URL after deploying>`
-- **Health Check**: `<backend-url>/api/health`
-- **WebSocket**: `wss://<backend-host>/ws?matchId=demo&since=0`
+- **Frontend (Vercel)**: https://krikbuzz-pi-jet.vercel.app
+- **Backend (Render)**: https://krikbuzz-mmwz.onrender.com
+- **Health Check**: https://krikbuzz-mmwz.onrender.com/api/health
+- **WebSocket**: `wss://krikbuzz-mmwz.onrender.com/ws?matchId=demo&since=0`
 
 ## Demo Credentials (Development Seed)
 
